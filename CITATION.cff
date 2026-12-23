@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you mention this game, please cite it as below."
+type: software
+title: "Velmoxia Chess in the Garden: a chess game against an opponent on film"
+version: "0.50 (build jardim-50)"
+date-released: "2026-12-23"
+doi: 10.5281/zenodo.25568463
+url: "https://velmoxia.com/chess-in-the-garden/"
+repository-code: "https://github.com/velmoxia/chess-in-the-garden"
+authors:
+  - family-names: "Ramos Coelho"
+    given-names: "Bernardo"
+    orcid: "https://orcid.org/0009-0000-0578-8544"
+    affiliation: "Velmoxia"
